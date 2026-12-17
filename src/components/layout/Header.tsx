@@ -14,7 +14,6 @@ const NAV = [
   { href: '/', key: 'home' },
   { href: '/productos', key: 'products' },
   { href: '/cultivos', key: 'crops' },
-  { href: '/casos', key: 'casos' },
   { href: '/nosotros', key: 'about' },
   { href: '/contacto', key: 'contact' },
 ] as const;
@@ -74,7 +73,7 @@ export function Header() {
           )}
         >
           <Image
-            src="/textures/campo-hero.jpg"
+            src="/textures/campo-soja-suave.jpg"
             alt=""
             fill
             sizes="100vw"
@@ -170,7 +169,7 @@ export function Header() {
         {/* Mismo campo de fondo, apenas insinuado */}
         <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
           <Image
-            src="/textures/campo-header.jpg"
+            src="/textures/campo-soja-suave.jpg"
             alt=""
             fill
             sizes="100vw"

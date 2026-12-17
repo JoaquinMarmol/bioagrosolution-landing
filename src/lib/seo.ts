@@ -37,7 +37,7 @@ export function pageMetadata({
       url: `${siteConfig.url}/${locale}${path}`,
       title,
       description,
-      images: [{ url: '/og-image.jpg', width: 1536, height: 1024, alt: siteConfig.name }],
+      images: [{ url: '/og-bioagrosolutions.jpg', width: 1200, height: 630, alt: siteConfig.name }],
     },
   };
 }

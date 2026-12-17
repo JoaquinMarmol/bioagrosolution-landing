@@ -1,7 +1,7 @@
 import type { Config } from 'tailwindcss';
 
 /**
- * Tokens de marca Green Science (ver docs/02-design-system.md).
+ * Tokens de marca BioAgroSolutions (ver docs/02-design-system.md).
  * Mobile-first: contenedor 1200px, tipografías display (Sora) + body (Inter).
  */
 const config: Config = {

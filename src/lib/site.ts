@@ -4,8 +4,8 @@
  */
 export const siteConfig = {
   name: 'Bioagrosolutions',
-  tagline: 'Living Soil Biotechnology',
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://greenscience.bo',
+  tagline: 'Bioinsumos agrícolas',
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.bioagrosolutions.com.ar',
 
   // Contacto
   phones: ['+54 9 2262 48-7998'],

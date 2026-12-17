@@ -1,6 +1,6 @@
-# Green Science — Sitio web
+# BioAgroSolutions — Sitio web
 
-Sitio corporativo de **Green Science** (*Living Soil Biotechnology*): bioinsumos agrícolas de origen orgánico microbiano. Bilingüe ES/EN, mobile-first.
+Sitio corporativo de **BioAgroSolutions**: bioinsumos agrícolas de origen orgánico microbiano. Bilingüe ES/EN, mobile-first.
 
 ## Stack
 
@@ -53,7 +53,7 @@ src/
 ├─ lib/                  site.ts · seo.ts · crops.ts · loc.ts · cn.ts
 └─ middleware.ts         Middleware i18n
 messages/                es.json · en.json (toda la UI)
-public/                  Logos (logo-color, logo-dark, logo-symbol), og-image
+public/                  Logos (bioagro-color, bioagro-on-dark), og-bioagrosolutions, fotos
 ```
 
 ## Contenido y marca
@@ -62,16 +62,6 @@ public/                  Logos (logo-color, logo-dark, logo-symbol), og-image
 - **Textos de UI:** `messages/es.json` y `messages/en.json` (nunca hardcodeados en componentes).
 - **Datos de empresa:** `src/lib/site.ts`.
 - **Tokens de diseño:** `tailwind.config.ts`.
-
-### Logos
-
-Los logos provistos (`assets/`) se procesan a PNG recortados con `scripts/prep-logos.mjs`
-(usa `sharp`, solo en build-time). Para regenerarlos tras cambiar los originales:
-
-```bash
-npm install sharp --no-save
-node scripts/prep-logos.mjs
-```
 
 ## Deploy en Vercel
 

@@ -1,13 +1,12 @@
 {
   "site": {
     "name": "Bioagrosolutions",
-    "tagline": "Living Soil Biotechnology"
+    "tagline": "Bioinsumos agrícolas"
   },
   "nav": {
     "home": "Inicio",
     "products": "Productos",
     "crops": "Cultivos",
-    "casos": "Casos de éxito",
     "about": "Nosotros",
     "contact": "Contacto",
     "openMenu": "Abrir menú",
@@ -21,7 +20,6 @@
     "whatsapp": "WhatsApp",
     "writeWhatsapp": "Escribir por WhatsApp",
     "backToProducts": "Volver a productos",
-    "readCase": "Ver el caso",
     "featured": "Destacado",
     "skipToContent": "Saltar al contenido",
     "language": "Idioma"
@@ -102,8 +100,8 @@
     "viewAll": "Ver fichas técnicas"
   },
   "why": {
-    "eyebrow": "Living Soil Biotechnology",
-    "title": "Suelo vivo, cultivos fuertes",
+    "eyebrow": "Nuestra tecnología",
+    "title": "Suelo sano, cultivos fuertes",
     "lead": "En Bioagrosolutions desarrollamos bioinsumos a partir de microorganismos benéficos vivos. Nuestra tecnología devuelve la vida al suelo: nutre, equilibra su microflora y activa las defensas naturales de la planta.",
     "points": {
       "micro": {
@@ -126,14 +124,14 @@
     "cta": "Conocé Bioagrosolutions"
   },
   "cta": {
-    "title": "¿Listo para un suelo más vivo?",
+    "title": "¿Listo para un suelo más sano?",
     "subtitle": "Conversemos sobre tu cultivo y armemos un plan biológico a tu medida.",
     "primary": "Contactar ahora",
     "whatsapp": "Escribir por WhatsApp",
     "whatsappMessage": "Hola Bioagrosolutions, quiero más información sobre sus bioinsumos."
   },
   "footer": {
-    "tagline": "Bioinsumos agrícolas de origen orgánico microbiano para suelos vivos y agricultura sostenible.",
+    "tagline": "Bioinsumos agrícolas de origen orgánico microbiano para suelos sanos y agricultura sostenible.",
     "parent": "Una empresa de BioAgroSolutions",
     "navTitle": "Navegación",
     "productsTitle": "Productos",
@@ -177,38 +175,15 @@
     "whatsappMessage": "Hola Bioagrosolutions, quiero información sobre {product}.",
     "relatedTitle": "Otros productos"
   },
-  "casosPage": {
-    "eyebrow": "Resultados en campo",
-    "title": "Casos de éxito",
-    "subtitle": "Resultados reales de productores con la línea Bioagrosolutions: soja, trigo, maíz, arroz, sorgo y ganadería. Lo que se ve en el lote, contado por quienes lo aplicaron."
-  },
-  "casoDetail": {
-    "back": "Volver a casos",
-    "situationTitle": "Situación inicial",
-    "treatmentTitle": "Tratamiento aplicado",
-    "resultTitle": "Resultado",
-    "galleryTitle": "Galería",
-    "quotesTitle": "Lo que dijeron en el campo",
-    "sectionPending": "Relato en preparación: este tramo proviene de los audios del productor y se completará al transcribirlos.",
-    "audioPending": "Parte del relato de este caso (inicio → cosecha) está en los audios del productor y se completará al transcribirlos. No publicamos datos sin confirmar.",
-    "cropLabel": "Cultivo",
-    "productLabel": "Producto",
-    "doseLabel": "Dosis",
-    "locationLabel": "Ubicación",
-    "usedProducts": "Producto usado",
-    "relatedTitle": "Más casos",
-    "viewAll": "Ver todos los casos",
-    "ctaButton": "Consultar por este caso",
-    "whatsappMessage": "Hola Bioagrosolutions, vi el caso \"{caso}\" y quiero más información."
-  },
   "about": {
     "eyebrow": "Nosotros",
-    "title": "Living Soil Biotechnology",
-    "intro": "Bioagrosolutions es una empresa boliviana dedicada al desarrollo, formulación y producción de bioinsumos agrícolas de origen orgánico microbiano. Desde Montero, Santa Cruz, llevamos tecnología de microorganismos benéficos al campo para construir suelos vivos y una agricultura más sostenible.",
+    "title": "Biotecnología al servicio del campo",
+    "intro": "Bioagrosolutions es una empresa boliviana dedicada al desarrollo, formulación y producción de bioinsumos agrícolas de origen orgánico microbiano. Desde Santa Cruz de la Sierra, llevamos tecnología de microorganismos benéficos al campo para construir suelos sanos y una agricultura más sostenible.",
+    "teamAlt": "Equipo de Bioagrosolutions en un lote de soja",
     "missionTitle": "Nuestra misión",
     "missionText": "Ofrecer alternativas biológicas eficaces a los insumos químicos, mejorando la salud del suelo y la rentabilidad del agricultor sin dejar residuos tóxicos.",
     "approachTitle": "Nuestro enfoque",
-    "approachText": "Trabajamos con consorcios de bacterias y hongos benéficos que nutren la planta, fijan nitrógeno, solubilizan nutrientes y controlan plagas y enfermedades de forma biológica. Es lo que llamamos Living Soil Biotechnology: devolverle la vida al suelo.",
+    "approachText": "Trabajamos con consorcios de bacterias y hongos benéficos que nutren la planta, fijan nitrógeno, solubilizan nutrientes y controlan plagas y enfermedades de forma biológica.",
     "whatTitle": "¿Qué son los bioinsumos de origen orgánico microbiano?",
     "whatText": "Son productos formulados a base de microorganismos vivos seleccionados (bacterias, hongos y actinomicetos) que cumplen funciones específicas en el suelo y la planta: estimulan el crecimiento, mejoran la nutrición y ejercen control biológico, en equilibrio con el ecosistema.",
     "benefitsTitle": "Beneficios para tu producción",
@@ -253,20 +228,16 @@
   },
   "metadata": {
     "home": {
-      "title": "Bioagrosolutions — Bioinsumos agrícolas | Living Soil Biotechnology",
-      "description": "Bioinsumos de origen orgánico microbiano: biofertilizantes, bioestimulantes, bioinsecticidas y biofungicidas. 100% biológico, sin residuos. Montero, Santa Cruz, Bolivia."
+      "title": "Bioagrosolutions — Bioinsumos agrícolas",
+      "description": "Bioinsumos de origen orgánico microbiano: biofertilizantes, bioestimulantes, bioinsecticidas y biofungicidas. 100% biológico, sin residuos. Santa Cruz de la Sierra, Bolivia."
     },
     "products": {
       "title": "Productos",
       "description": "Catálogo de bioinsumos Bioagrosolutions: bioestimulantes, biofertilizantes, bioinsecticidas, biofungicidas, tratamiento de semillas y línea pecuaria."
     },
-    "casos": {
-      "title": "Casos de éxito",
-      "description": "Resultados reales con bioinsumos Bioagrosolutions en soja, trigo, maíz, arroz, sorgo y ganadería en Bolivia. Situación, tratamiento y resultado de cada caso."
-    },
     "about": {
       "title": "Nosotros",
-      "description": "Bioagrosolutions: biotecnología de suelo vivo. Bioinsumos de origen orgánico microbiano desde Montero, Santa Cruz, Bolivia."
+      "description": "Bioagrosolutions: bioinsumos de origen orgánico microbiano desde Santa Cruz de la Sierra, Bolivia."
     },
     "contact": {
       "title": "Contacto",

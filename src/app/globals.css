@@ -51,11 +51,6 @@
   .text-pretty {
     text-wrap: pretty;
   }
-  /* El símbolo del logo viene sobre fondo negro: "screen" deja pasar solo el verde
-     brillante sobre fondos oscuros, eliminando visualmente el recuadro negro. */
-  .blend-screen {
-    mix-blend-mode: screen;
-  }
   .mask-fade-x {
     -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
     mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);

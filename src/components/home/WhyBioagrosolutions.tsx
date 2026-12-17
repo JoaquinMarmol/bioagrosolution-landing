@@ -20,11 +20,11 @@ export function WhyBioagrosolutions() {
       {/* Foto de campo de fondo, con opacidad */}
       <div className="pointer-events-none absolute inset-0" aria-hidden>
         <Image
-          src="/textures/campo-suave.jpg"
+          src="/textures/campo-soja.jpg"
           alt=""
           fill
           sizes="100vw"
-          className="object-cover object-center opacity-55"
+          className="object-cover object-[center_35%] opacity-55"
         />
         <div
           className="absolute inset-0"
@@ -41,14 +41,6 @@ export function WhyBioagrosolutions() {
       <div
         className="pointer-events-none absolute -right-24 top-0 h-96 w-96 rounded-full bg-forest/30 blur-[120px]"
         aria-hidden
-      />
-      <Image
-        src="/logo-symbol.png"
-        alt=""
-        aria-hidden
-        width={469}
-        height={696}
-        className="blend-screen pointer-events-none absolute -bottom-16 right-2 hidden h-[28rem] w-auto opacity-30 lg:block"
       />
 
       <Container className="relative py-16 sm:py-20 lg:py-28">

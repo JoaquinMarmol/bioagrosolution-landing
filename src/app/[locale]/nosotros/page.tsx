@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import {
   Target,
   Sprout,
@@ -53,9 +54,21 @@ export default function AboutPage({ params: { locale } }: { params: { locale: st
     <>
       <PageHero eyebrow={t('eyebrow')} title={t('title')} subtitle={t('intro')} />
 
-      {/* Misión + Enfoque */}
+      {/* Equipo + Misión + Enfoque */}
       <Section className="bg-white">
-        <div className="grid gap-6 lg:grid-cols-2">
+        <div className="grid gap-6 lg:grid-cols-2 lg:gap-8">
+          <FadeIn className="lg:row-span-2">
+            <div className="relative aspect-[4/5] h-full w-full overflow-hidden rounded-3xl shadow-card ring-1 ring-ink/10">
+              <Image
+                src="/nosotros/equipo.jpg"
+                alt={t('teamAlt')}
+                fill
+                priority
+                sizes="(min-width: 1200px) 560px, (min-width: 1024px) 50vw, 100vw"
+                className="object-cover object-bottom"
+              />
+            </div>
+          </FadeIn>
           {[
             { Icon: Target, title: t('missionTitle'), text: t('missionText') },
             { Icon: Sprout, title: t('approachTitle'), text: t('approachText') },

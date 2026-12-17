@@ -52,7 +52,7 @@ export async function generateMetadata({
       url: `${siteConfig.url}/${locale}`,
       title: tm('home.title'),
       description: tm('home.description'),
-      images: [{ url: '/og-image.jpg', width: 1536, height: 1024, alt: siteConfig.name }],
+      images: [{ url: '/og-bioagrosolutions.jpg', width: 1200, height: 630, alt: siteConfig.name }],
     },
   };
 }
@@ -79,8 +79,8 @@ export default async function LocaleLayout({
     legalName: 'Bioagrosolutions',
     slogan: siteConfig.tagline,
     url: `${siteConfig.url}/${locale}`,
-    logo: `${siteConfig.url}/logo-color.png`,
-    image: `${siteConfig.url}/og-image.jpg`,
+    logo: `${siteConfig.url}/bioagro-color.png`,
+    image: `${siteConfig.url}/og-bioagrosolutions.jpg`,
     email: siteConfig.email,
     telephone: `+${siteConfig.whatsapp}`,
     address: {

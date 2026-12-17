@@ -35,7 +35,7 @@ Después abrí:
 1. **Revisar cómo se ve.** No pude verificarlo renderizado: el entorno donde trabajo no llega a compilar y servir Next dentro de su límite de tiempo. TypeScript compila sin errores (`npx tsc --noEmit` pasa limpio), pero el ajuste fino visual —espaciados, ritmo de animaciones, cómo respira en mobile— necesita verlo en pantalla.
 2. **Traducir `/cultivos`.** Los textos de esa página están escritos directo en español; en inglés se ven en español. Falta pasarlos a `messages/`.
 3. **Página por cultivo.** Hoy el explorador es una sola página con selector. Se puede abrir `/cultivos/[slug]` para SEO, con la infografía descargable y el caso de éxito de ese cultivo.
-4. **Conectar con los casos.** Cada cultivo podría linkear a su caso real en `/casos`.
+4. **Casos de éxito.** La página se dio de baja; falta armarla con los casos propios de BioAgroSolutions.
 
 ## Nota sobre el contenido
 

@@ -16,24 +16,15 @@ export function FinalCTA() {
           {/* Foto de campo con opacidad sobre el degradé de marca */}
           <div className="pointer-events-none absolute inset-0" aria-hidden>
             <Image
-              src="/textures/campo-suave.jpg"
+              src="/textures/campo-soja.jpg"
               alt=""
               fill
               sizes="(min-width: 1200px) 1200px, 100vw"
-              className="object-cover object-[center_62%] opacity-25"
+              className="object-cover object-[center_35%] opacity-25"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-forest-deep/40 via-transparent to-transparent" />
           </div>
 
-          {/* Símbolo de marca de fondo */}
-          <Image
-            src="/logo-symbol.png"
-            alt=""
-            aria-hidden
-            width={469}
-            height={696}
-            className="blend-screen pointer-events-none absolute -bottom-10 -right-6 h-64 w-auto opacity-20 sm:h-80"
-          />
           <div
             className="pointer-events-none absolute inset-0"
             style={{

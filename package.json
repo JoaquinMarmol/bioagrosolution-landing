@@ -1,8 +1,8 @@
 {
-  "name": "green-science-web",
+  "name": "bioagrosolutions-web",
   "version": "1.0.0",
   "private": true,
-  "description": "Sitio web corporativo de Green Science — Living Soil Biotechnology",
+  "description": "Sitio web corporativo de BioAgroSolutions — Bioinsumos agrícolas",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

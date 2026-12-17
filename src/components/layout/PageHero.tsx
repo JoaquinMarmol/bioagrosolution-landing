@@ -24,12 +24,12 @@ export function PageHero({
       {/* Foto de campo difuminada de fondo */}
       <div className="pointer-events-none absolute inset-0" aria-hidden>
         <Image
-          src="/textures/campo-hero.jpg"
+          src="/textures/campo-soja-suave.jpg"
           alt=""
           fill
           priority
           sizes="100vw"
-          className="object-cover object-[center_55%]"
+          className="object-cover object-[center_30%]"
         />
         {/* Velo suave: deja ver el campo y mantiene el texto legible */}
         <div
